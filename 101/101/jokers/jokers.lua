@@ -13,7 +13,7 @@ function return_JokerValues() -- not used, just here to demonstrate how you coul
     if context.joker_main and context.cardarea == G.jokers then
         return {
             chips = card.ability.extra.chips,       -- these are the 3 possible scoring effects any joker can return.
-            mult = card.ability.extra.mult,         -- adds mult (+)
+            mult = card.ability.extra.mult,         -- adds multiplier (+)
             x_mult = card.ability.extra.x_mult,     -- multiplies existing mult (*)
             card = self,                            -- under which card to show the message
             colour = G.C.CHIPS,                     -- colour of the message, Balatro has some predefined colours, (Balatro/globals.lua)
